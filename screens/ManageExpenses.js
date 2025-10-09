@@ -41,7 +41,7 @@ function ManageExpenses({ route, navigation }) {
       expensesCtx.addExpense({
         description: 'Test',
         amount: 19.99,
-        date: new Date('2022-05-19'),
+        date: new Date('2025-10-07'),
       });
     }
     navigation.goBack();

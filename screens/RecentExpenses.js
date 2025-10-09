@@ -10,8 +10,9 @@ function RecentExpenses() {
   const recentExpenses = expensesCtx.expenses.filter((expense) => {
     const today = new Date();
     const date7DaysAgo = getDateMinusDays(today, 7);
-
-    return expense.date >= date7DaysAgo && expense.date <= today;
+    const result = expense.date >= date7DaysAgo && expense.date <= today
+    console.log(expense.date, date7DaysAgo, today, result);
+    return result;
   });
 
   return (
